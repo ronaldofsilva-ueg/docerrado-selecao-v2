@@ -1,0 +1,94 @@
+/*
+Theme Name: DoCerrado Base
+Template: storefront
+Version: 1.0.0
+Text Domain: docerrado-base
+*/
+
+:root {
+	--dc-verde: #2E5E3E;
+	--dc-terra: #8A4425;
+	--dc-ipe: #E3A11B;
+	--dc-tinta: #3A4136;
+}
+
+body {
+	color: var(--dc-tinta);
+}
+
+a,
+.site-header-cart .cart-contents,
+.woocommerce-breadcrumb a {
+	color: var(--dc-verde);
+}
+
+.site-header {
+	background-color: #fff;
+	border-bottom: 4px solid var(--dc-ipe);
+}
+
+.dc-logo img {
+	display: block;
+	width: auto;
+	max-height: 64px;
+}
+
+.storefront-primary-navigation,
+.main-navigation ul.menu ul.sub-menu,
+.main-navigation ul.nav-menu ul.children {
+	background-color: var(--dc-verde);
+}
+
+.main-navigation ul li a,
+.main-navigation ul li a:hover {
+	color: #fff;
+}
+
+button,
+input[type="button"],
+input[type="submit"],
+.button,
+.widget a.button,
+.added_to_cart {
+	background-color: var(--dc-verde);
+	border-color: var(--dc-verde);
+	color: #fff;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.button:hover,
+.widget a.button:hover {
+	background-color: var(--dc-terra);
+	border-color: var(--dc-terra);
+	color: #fff;
+}
+
+button.alt,
+.button.alt,
+.single_add_to_cart_button,
+.checkout-button,
+#place_order {
+	background-color: var(--dc-terra);
+	border-color: var(--dc-terra);
+}
+
+.price,
+.woocommerce-Price-amount {
+	color: var(--dc-verde);
+}
+
+.onsale {
+	background-color: var(--dc-ipe);
+	border-color: var(--dc-ipe);
+	color: var(--dc-tinta);
+}
+
+.site-footer {
+	background-color: var(--dc-tinta);
+	color: #e8e4da;
+}
+
+.site-footer a {
+	color: var(--dc-ipe);
+}

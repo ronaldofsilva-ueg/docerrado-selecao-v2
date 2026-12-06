@@ -1,0 +1,16 @@
+.README.md
+.README
+.env
+.docerrado-selecao.zip
+.instalar.ps1
+.instalar.bat
+.instalar.sh
+wordpress/*
+!wordpress/wp-content/
+wordpress/wp-content/*
+!wordpress/wp-content/themes/
+wordpress/wp-content/themes/*
+!wordpress/wp-content/themes/docerrado-base/
+!wordpress/wp-content/plugins/
+wordpress/wp-content/plugins/*
+!wordpress/wp-content/plugins/docerrado-*/

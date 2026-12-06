@@ -1,0 +1,198 @@
+{
+  "categorias": [
+    {
+      "slug": "frutos-do-cerrado",
+      "nome": "Frutos do Cerrado"
+    },
+    {
+      "slug": "farinhas-e-polpas",
+      "nome": "Farinhas e polpas"
+    },
+    {
+      "slug": "oleos-e-cosmeticos",
+      "nome": "Óleos e cosméticos"
+    },
+    {
+      "slug": "mel-e-derivados",
+      "nome": "Mel e derivados"
+    },
+    {
+      "slug": "biojoias",
+      "nome": "Biojoias"
+    },
+    {
+      "slug": "artesanato",
+      "nome": "Artesanato"
+    }
+  ],
+  "produtores": [
+    {
+      "login": "vereda-viva",
+      "loja": "Associação Extrativista Vereda Viva",
+      "email": "vereda-viva@exemplo.docerrado.com.br",
+      "telefone": "(62) 99999-0001",
+      "municipio": "Posse",
+      "cep": "73900-000",
+      "endereco": "Zona rural, Vereda do Buritizal",
+      "senha": "produtor",
+      "avatar": "avatar-vereda-viva.jpg",
+      "capa": "capa-vereda-viva.jpg"
+    },
+    {
+      "login": "flor-do-ipe",
+      "loja": "Meliponário Flor do Ipê",
+      "email": "flor-do-ipe@exemplo.docerrado.com.br",
+      "telefone": "(62) 99999-0003",
+      "municipio": "Mambaí",
+      "cep": "73970-000",
+      "endereco": "Sítio Flor do Ipê",
+      "senha": "produtor",
+      "avatar": "avatar-flor-do-ipe.jpg",
+      "capa": "capa-flor-do-ipe.jpg"
+    },
+    {
+      "login": "mulheres-sociobio-sao-joao",
+      "loja": "Coletivo de Mulheres da Sociobiodiversidade",
+      "email": "coletivo-sao-joao@exemplo.docerrado.com.br",
+      "telefone": "(62) 99999-0006",
+      "municipio": "São Domingos",
+      "cep": "73860-000",
+      "endereco": "Povoado São João",
+      "senha": "produtor",
+      "avatar": "avatar-mulheres-sociobio-sao-joao.jpg",
+      "capa": "capa-mulheres-sociobio-sao-joao.jpg"
+    }
+  ],
+  "clientes": [
+    {
+      "login": "cliente-teste",
+      "email": "cliente@docerrado.local",
+      "senha": "cliente",
+      "nome": "Maria",
+      "sobrenome": "Teste",
+      "cidade": "Goiânia",
+      "estado": "GO",
+      "cep": "74000-000",
+      "endereco": "Rua Teste, 100"
+    }
+  ],
+  "produtos": [
+    {
+      "sku": "DC-BAR-TOR",
+      "nome": "Castanha de baru torrada 200 g",
+      "produtor": "vereda-viva",
+      "categoria": "frutos-do-cerrado",
+      "preco": "24.90",
+      "estoque": 60,
+      "peso": 0.22,
+      "resumo": "Castanha de baru torrada lentamente, crocante e com sabor que lembra amendoim e castanha-de-caju.",
+      "descricao": "O baru é a castanha símbolo do Cerrado. Os frutos são coletados no chão, depois da queda natural, quebrados um a um e torrados em pequenos lotes. Ótimo como petisco, em saladas, granolas e pratos doces e salgados.",
+      "imagem": "produto-dc-bar-tor.jpg"
+    },
+    {
+      "sku": "DC-FAR-BAR",
+      "nome": "Farinha de baru 500 g",
+      "produtor": "vereda-viva",
+      "categoria": "farinhas-e-polpas",
+      "preco": "39.90",
+      "estoque": 25,
+      "peso": 0.52,
+      "resumo": "Farinha da castanha de baru torrada e moída, rica em sabor.",
+      "descricao": "Use em bolos, pães, farofas, vitaminas e para empanar. Pode substituir parte da farinha de trigo em receitas.",
+      "imagem": "produto-dc-far-bar.jpg"
+    },
+    {
+      "sku": "DC-OLE-BAR",
+      "nome": "Óleo de baru extravirgem 250 ml",
+      "produtor": "vereda-viva",
+      "categoria": "oleos-e-cosmeticos",
+      "preco": "59.90",
+      "estoque": 18,
+      "peso": 0.45,
+      "resumo": "Óleo prensado a frio da castanha de baru, suave e levemente adocicado.",
+      "descricao": "Para finalizar saladas, legumes e pães. Também é usado puro na pele e nos cabelos.",
+      "imagem": "produto-dc-ole-bar.jpg"
+    },
+    {
+      "sku": "DC-MEL-JAT",
+      "nome": "Mel de jataí 250 g",
+      "produtor": "flor-do-ipe",
+      "categoria": "mel-e-derivados",
+      "preco": "45.00",
+      "estoque": 15,
+      "peso": 0.4,
+      "resumo": "Mel de abelha nativa sem ferrão, levemente ácido e muito aromático.",
+      "descricao": "A jataí produz pouco mel por colmeia, por isso ele é raro e especial. Mais líquido que o mel comum, é ótimo puro, com frutas e queijos. Pode fermentar levemente com o tempo: é natural.",
+      "imagem": "produto-dc-mel-jat.jpg"
+    },
+    {
+      "sku": "DC-MEL-SIL",
+      "nome": "Mel silvestre do Cerrado 500 g",
+      "produtor": "flor-do-ipe",
+      "categoria": "mel-e-derivados",
+      "preco": "32.00",
+      "estoque": 40,
+      "peso": 0.7,
+      "resumo": "Mel de florada silvestre, encorpado, colhido em pequenos lotes.",
+      "descricao": "Produzido por abelhas Apis em apiários instalados entre o Cerrado nativo. A cor e o sabor mudam conforme a florada de cada safra. Pode cristalizar: basta aquecer em banho-maria.",
+      "imagem": "produto-dc-mel-sil.jpg"
+    },
+    {
+      "sku": "DC-BIO-COL",
+      "nome": "Colar de sementes de jatobá e capim-dourado",
+      "produtor": "mulheres-sociobio-sao-joao",
+      "categoria": "biojoias",
+      "preco": "68.00",
+      "estoque": 8,
+      "peso": 0.06,
+      "resumo": "Colar longo com sementes de jatobá polidas e contas de capim-dourado.",
+      "descricao": "Biojoia feita à mão pelas artesãs do coletivo. As sementes de jatobá são lixadas e polidas uma a uma, e as contas de capim-dourado são trançadas com seda de buriti. Cada peça é única.",
+      "imagem": "produto-dc-bio-col.jpg"
+    },
+    {
+      "sku": "DC-BIO-PUL",
+      "nome": "Pulseira de sementes nativas",
+      "produtor": "mulheres-sociobio-sao-joao",
+      "categoria": "biojoias",
+      "preco": "28.00",
+      "estoque": 20,
+      "peso": 0.02,
+      "resumo": "Pulseira elástica com sementes nativas do Cerrado em tons naturais.",
+      "descricao": "Combina sementes de olho-de-cabra, tento e jatobá, montadas em elástico resistente. As cores são as das próprias sementes, sem tingimento.",
+      "imagem": "produto-dc-bio-pul.jpg",
+      "preco_promocional": "24.00"
+    },
+    {
+      "sku": "DC-ART-CES",
+      "nome": "Cesto de palha de buriti",
+      "produtor": "mulheres-sociobio-sao-joao",
+      "categoria": "artesanato",
+      "preco": "75.00",
+      "estoque": 6,
+      "peso": 0.35,
+      "resumo": "Cesto trançado em palha de buriti, firme e leve, para organizar a casa.",
+      "descricao": "A palha é tirada do olho do buriti, seca e trançada à mão. Serve para frutas, pães, revistas ou como organizador.",
+      "imagem": "produto-dc-art-ces.jpg"
+    }
+  ],
+  "pedidos": [
+    {
+      "cliente": "cliente-teste",
+      "status": "processing",
+      "itens": [
+        [
+          "DC-BAR-TOR",
+          2
+        ],
+        [
+          "DC-MEL-JAT",
+          1
+        ],
+        [
+          "DC-BIO-COL",
+          1
+        ]
+      ]
+    }
+  ]
+}
